@@ -1,0 +1,61 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "WMS API",
+    "version": "1.0.0"
+  },
+  "basePath": "/api/v1",
+  "schemes": ["http"],
+  "paths": {
+    "/healthz": {
+      "get": {
+        "summary": "Health check",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/auth/login": {
+      "post": {
+        "summary": "Login",
+        "responses": {
+          "200": { "description": "OK" }
+        }
+      }
+    },
+    "/auth/register": {
+      "post": {
+        "summary": "Register",
+        "responses": {
+          "201": { "description": "Created" }
+        }
+      }
+    },
+    "/auth/refresh": {
+      "post": {
+        "summary": "Refresh tokens",
+        "responses": {
+          "200": { "description": "OK" }
+        }
+      }
+    },
+    "/auth/logout": {
+      "delete": {
+        "summary": "Logout",
+        "responses": {
+          "200": { "description": "OK" }
+        }
+      }
+    },
+    "/products": {
+      "get": {
+        "summary": "List products",
+        "responses": {
+          "200": { "description": "OK" }
+        }
+      }
+    }
+  }
+}

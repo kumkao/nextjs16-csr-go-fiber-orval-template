@@ -1,0 +1,14 @@
+# Frontend
+frontend/.next/
+frontend/node_modules/
+frontend/.env.local
+frontend/.turbo/
+
+# Backend
+backend/tmp/
+backend/bin/
+backend/.env
+
+# Shared
+.env.local
+.env
